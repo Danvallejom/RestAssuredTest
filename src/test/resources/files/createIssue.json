@@ -1,0 +1,26 @@
+{
+  "fields": {
+    "project": {
+      "key": "SCRUM"
+    },
+    "summary": "PRUEBA 3 FINAL SUBIENDO UN ATTACHMENT",
+    "issuetype": {
+      "name": "Bug"
+    },
+    "description": {
+      "type": "doc",
+      "version": 1,
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "text": "Este payload lo cree desde un archivo"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
